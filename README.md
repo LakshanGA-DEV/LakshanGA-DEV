@@ -7,7 +7,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML-0B3D91?style=flat-square" alt="Focus: AI/ML">
   <img src="https://img.shields.io/badge/Building-local--first%20apps-2E7D32?style=flat-square" alt="Building local-first apps">
-  <img src="https://img.shields.io/badge/Chess-2×%20district%20champion-6A1B9A?style=flat-square" alt="Chess: 2x district champion">
 </p>
 
 ---
@@ -71,7 +70,7 @@ I'm also working on the other side of this: coding, debugging and re-implementin
 
 ## ♟️ Outside code
 
-Chess (two district-level championship wins, and I teach a student), anime, fitness and finding better ways to stay productive.
+Chess (I also teach a student), anime, fitness and finding better ways to stay productive.
 
 ---
 
