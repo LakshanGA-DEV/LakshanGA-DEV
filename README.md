@@ -47,12 +47,6 @@ Right now I'm working towards a deep understanding of ML, deep learning and the 
 | **[Tactics Forge](https://github.com/LakshanGA-DEV/tactics-forge)** | A chess puzzle trainer with 5,607 checked Lichess puzzles across 80 themes, hints, spaced mistake review and an offline version for my student. |
 | **[Creative Journal](https://github.com/LakshanGA-DEV/Creative-journal)** | A digital memory jar: weekly sticky notes dropped into a 3D jar, with an on-device analyzer for monthly and yearly reviews. |
 
-## 🤝 How I build: AI-assisted, human-directed
-
-I build my projects **with AI assistance**, and I want that to be clear. The ideas, the requirements, the design decisions and the final say are mine. Much of the code, the tests and the first drafts of the documentation were written with AI tools (Claude, ChatGPT and Gemini) in pair-programming sessions. Each project's README says what was AI-assisted, and I don't rely on trusting the AI's output: the projects are checked with automated tests.
-
-I'm also working on the other side of this: coding, debugging and re-implementing things **without** AI, so my independent skills keep up with what I can build with help.
-
 ## 📚 Currently learning
 
 - Machine learning from first principles: 85 core topics, intuition first and then the maths
@@ -74,4 +68,3 @@ Chess (I also teach a student), anime, fitness and finding better ways to stay p
 
 ---
 
-<p align="center"><i>This profile README was written with AI assistance and reviewed by me.</i></p>
