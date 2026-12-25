@@ -35,7 +35,7 @@ Right now I'm working towards a deep understanding of ML, deep learning and the 
 |---|---|---|
 | **VithaiGuard** | Offline-first Tamil/English decision support for community seed banks: shortage simulation, reserve-aware allocation and an audit trail. Selected for **RIDE 2027** (rural technology). I lead a team of four. | In progress · private repo |
 | **Student Helper — Advanced AIML** | A local-first platform that helps students study and stay organised. | Local demo · private repo |
-| **[AI/ML Mastery Platform](https://github.com/LakshanGA-DEV/ai-ml-master-platform)** · [Screenshots](https://github.com/LakshanGA-DEV/ai-ml-master-platform/tree/main/docs/media) | An offline-first Flask + SQLite workspace for learning AI/ML: 400 topics, 1,310 assessment questions, 40 coding labs and progress analytics. | Source import pending |
+| **[AI/ML Mastery Platform](https://github.com/LakshanGA-DEV/ai-ml-master-platform)** · [Screenshots](https://github.com/LakshanGA-DEV/ai-ml-master-platform/tree/main/docs/media) | An offline-first Flask + SQLite workspace for learning AI/ML: 400 topics, 1,310 assessment questions, 40 coding labs and progress analytics. | Runs locally |
 | **Mindscape Studio** | Turns notebook ideas into editable, animated 3D idea graphs so the order and connections of an idea are easy to see. | In progress · private repo |
 
 ### Other projects
@@ -46,6 +46,8 @@ Right now I'm working towards a deep understanding of ML, deep learning and the 
 | **[PropPredict AI](https://github.com/LakshanGA-DEV/PropPredict-AI)** · [Screenshots](https://github.com/LakshanGA-DEV/PropPredict-AI#demo) | An experimental house-price estimator for India and the US: FastAPI, stacked regression, prediction intervals and SHAP explanations. A learning prototype on synthetic data, not a valuation service. |
 | **[Tactics Forge](https://github.com/LakshanGA-DEV/tactics-forge)** · [Live demo](https://tactics-forge-spartanz8.vercel.app/) | A chess puzzle trainer with 5,607 checked Lichess puzzles across 80 themes, hints, spaced mistake review and an offline version for my student. |
 | **[Creative Journal](https://github.com/LakshanGA-DEV/Creative-journal)** · [Live demo](https://creative-journal-spartanz8.vercel.app/) | A digital memory jar: weekly sticky notes dropped into a 3D jar, with an on-device analyzer for monthly and yearly reviews. |
+| **[DSA Visualizer](https://github.com/LakshanGA-DEV/DSA-Visualizer)** · [Screenshots](https://github.com/LakshanGA-DEV/DSA-Visualizer/tree/main/docs/screenshots) | 70 data structure and algorithm topics with a lesson, a live visualizer and timed coding interviews. |
+| **[SD Visualizer](https://github.com/LakshanGA-DEV/SD-Visualized)** · [Screenshots](https://github.com/LakshanGA-DEV/SD-Visualized/tree/main/docs/screenshots) | 90 system design topics, each with a lesson and a simulation in the browser. |
 
 ## 📚 Currently learning
 
