@@ -82,7 +82,7 @@ A self-hosted platform to run, trace, evaluate and compare AI agents.
 
 #### [DataFindr](https://github.com/LakshanGA-DEV/dataset-retrieval)
 
-[Screenshots](https://github.com/LakshanGA-DEV/dataset-retrieval/tree/main/docs/images)
+[Live demo](https://datafindr-khaki.vercel.app/) (sample data) · [Screenshots](https://github.com/LakshanGA-DEV/dataset-retrieval/tree/main/docs/images)
 
 Type a project title and get ranked public datasets for it.
 
@@ -164,7 +164,7 @@ An experimental house-price estimator for India and the US.
 
 #### [NEXUS](https://github.com/LakshanGA-DEV/Nexus-extension)
 
-[Screenshots](https://github.com/LakshanGA-DEV/Nexus-extension/tree/main/docs/store-assets)
+[Live preview](https://nexus-preview-theta.vercel.app/) (sample tabs) · [Screenshots](https://github.com/LakshanGA-DEV/Nexus-extension/tree/main/docs/store-assets)
 
 A local-first Chrome extension for tabs, research links and working sessions.
 
