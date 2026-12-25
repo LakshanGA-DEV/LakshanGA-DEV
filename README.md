@@ -134,7 +134,7 @@ Step through 85 ML topics line by line, like Python Tutor for algorithms.
 
 #### [DSA Visualizer](https://github.com/LakshanGA-DEV/DSA-Visualizer)
 
-[Screenshots](https://github.com/LakshanGA-DEV/DSA-Visualizer/tree/main/docs/screenshots)
+[Live demo](https://dsa-visualizer-beige-five.vercel.app/) · [Screenshots](https://github.com/LakshanGA-DEV/DSA-Visualizer/tree/main/docs/screenshots)
 
 Watch data structures and algorithms run, line by line.
 
@@ -143,7 +143,7 @@ Watch data structures and algorithms run, line by line.
 
 #### [SD Visualizer](https://github.com/LakshanGA-DEV/SD-Visualized)
 
-[Screenshots](https://github.com/LakshanGA-DEV/SD-Visualized/tree/main/docs/screenshots)
+[Live demo](https://sd-visualizer-beta.vercel.app/) · [Screenshots](https://github.com/LakshanGA-DEV/SD-Visualized/tree/main/docs/screenshots)
 
 System design you can run, break and measure.
 
