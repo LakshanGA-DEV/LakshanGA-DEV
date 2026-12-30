@@ -31,7 +31,9 @@ Right now I'm working towards a deep understanding of ML, deep learning and the 
 
 ### ⭐ Flagship work
 
-#### VithaiGuard
+#### [VithaiGuard](https://github.com/LakshanGA-DEV/VithaiGuard)
+
+[Screenshots](https://github.com/LakshanGA-DEV/VithaiGuard#screenshots)
 
 Offline-first Tamil/English decision support for community seed banks.
 
@@ -40,7 +42,7 @@ Offline-first Tamil/English decision support for community seed banks.
 - Keeps an audit trail of decisions
 - Selected for **RIDE 2027** (rural technology); I lead a team of four
 
-**Status:** in progress · private repository
+**Status:** research prototype on synthetic data · release review pending
 
 #### Student Helper — Advanced AIML
 
@@ -68,6 +70,16 @@ Turns notebook ideas into editable, animated 3D idea graphs.
 **Status:** in progress · private repository
 
 ### 🤖 AI and data tools
+
+#### [ReplicaLab](https://github.com/LakshanGA-DEV/replicalab)
+
+[Screenshots](https://github.com/LakshanGA-DEV/replicalab#screenshots)
+
+Turns a published machine learning paper into an experiment you can verify.
+
+- Reads the paper from a PDF, DOI, arXiv number or link; every missing setting is shown as missing
+- Plans the experiment and runs it in an isolated Docker container, once per seed
+- Calculates the metrics itself and decides by rules locked before the run: reproduced, partly reproduced, not reproduced, blocked or inconclusive
 
 #### [AgentOps](https://github.com/LakshanGA-DEV/Agentops)
 
